@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "截断保字",
+    "detail": "服务商以内容安全类错误（content_filter、Gemini SAFETY、Anthropic 拒答等）掐断回复时，把这次失败改写成普通的 max-tokens 结束，宿主会保留已经生成的文本，而不是整条丢掉。"
+  }
+}

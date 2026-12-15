@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Keep Partial Text",
+    "detail": "When the provider cuts a reply off with a content-safety failure (content_filter, Gemini SAFETY, Anthropic refusal, ...), rewrite that failure into a normal max-tokens finish so the host keeps the text already generated instead of discarding the whole message."
+  }
+}
